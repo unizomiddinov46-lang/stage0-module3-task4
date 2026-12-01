@@ -6,6 +6,6 @@ public class IntRepresentation {
     int h = 104;
     int a = 97;
     int r = 114;
-    System.out.println("" + (char) c + (char) h + (char) a + (char) r);
+    System.out.println((char) c + (char) h + (char) a + (char) r);
     }
 }
